@@ -6,19 +6,27 @@ What this repository is
   Repository: SRS-BABS/SRS-BABS (owned by the Snyder-Robinson Foundation account; site editor: Menachem Handler)
 
 Files
-  index.html          the site (a single self-contained page; all pages are built inside it)
+  index.html and nine other .html pages   one file per page (about, treatments, research, stories, regina,
+                      roberto, family-space, who-we-are, add-your-family)
+  assets/site.css     all styles
+  assets/site.js      all behaviour; the number of families is the line "var FAMILY_COUNT" at the top
+  assets/fonts/       Crimson Pro and Work Sans
+  assets/img/         photographs and the logo
   assets/docs/        ICPD-programme-2026.pdf
   assets/video/       coalition-2 and roberto clips (.mp4, .webm, -poster.jpg)
   robots.txt          allows search engines; points to the sitemap
-  sitemap.xml         the site address for search engines
+  sitemap.xml         the ten page addresses for search engines
   CNAME               one line: bachmann-bupp.org.  DO NOT DELETE OR EDIT. Removing it takes the domain offline.
   .nojekyll           tells GitHub Pages to serve files as they are
   README.txt          this file
 
 Updating the site
-  Replace index.html (and add any new files under assets/) through "Add file > Upload files" on main.
+  Upload the changed files to the same place through "Add file > Upload files" on main.
   Changes appear on bachmann-bupp.org within a few minutes.
   Do not change CNAME, and do not change the Pages settings.
+
+Contact form
+  The form on add-your-family.html sends through Web3Forms (free plan) to the Coalition's contact address.
 
 Domain and DNS (bachmann-bupp.org, registered and managed at Squarespace Domains)
   A     @    185.199.108.153
